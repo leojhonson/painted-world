@@ -4,10 +4,12 @@
 
 <table>
 <tr><td><img src="examples/tide/reveal.jpg" alt="A cobbled road crosses the sand to a small chapel"></td><td><img src="examples/koi/reveal.jpg" alt="Koi swim in dark water between red maple leaves"></td></tr>
-<tr><td align="center"><b>The Tide Road</b><br>pull the sea back<br><a href="examples/tide/tide.mp4">film</a> · <a href="examples/tide/index.html">page</a></td><td align="center"><b>The Koi Pond</b><br>sweep the leaves aside<br><a href="examples/koi/koi.mp4">film</a> · <a href="examples/koi/index.html">page</a></td></tr>
+<tr><td align="center"><b>The Tide Road</b><br>pull the sea back<br><a href="examples/tide/tide.mp4">film</a> · <a href="https://leojhonson.github.io/painted-world/examples/tide/">play it</a></td><td align="center"><b>The Koi Pond</b><br>sweep the leaves aside<br><a href="examples/koi/koi.mp4">film</a> · <a href="https://leojhonson.github.io/painted-world/examples/koi/">play it</a></td></tr>
 <tr><td><img src="examples/mist/reveal.jpg" alt="Flooded rice terraces shine inside a ring of mist"></td><td><img src="examples/ivy/reveal.jpg" alt="A blue door stands open on a sunlit garden"></td></tr>
-<tr><td align="center"><b>The Mist Terraces</b><br>roll the mist away<br><a href="examples/mist/mist.mp4">film</a> · <a href="examples/mist/index.html">page</a></td><td align="center"><b>The Ivy Door</b><br>draw the ivy aside<br><a href="examples/ivy/ivy.mp4">film</a> · <a href="examples/ivy/index.html">page</a></td></tr>
+<tr><td align="center"><b>The Mist Terraces</b><br>roll the mist away<br><a href="examples/mist/mist.mp4">film</a> · <a href="https://leojhonson.github.io/painted-world/examples/mist/">play it</a></td><td align="center"><b>The Ivy Door</b><br>draw the ivy aside<br><a href="examples/ivy/ivy.mp4">film</a> · <a href="https://leojhonson.github.io/painted-world/examples/ivy/">play it</a></td></tr>
 </table>
+
+**Play all four in your browser: [leojhonson.github.io/painted-world](https://leojhonson.github.io/painted-world/)**
 
 ## Install
 

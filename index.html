@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painted World</title><meta name="description" content="Four small living places made of 3D brushstrokes. One gesture opens each of them.">
+<style>
+body{margin:0;background:#F1EADB;color:#3f382e;font:18px/1.5 Georgia,'Times New Roman',serif}
+main{max-width:1180px;margin:0 auto;padding:clamp(24px,5vw,64px) clamp(16px,4vw,40px)}
+h1{font-size:clamp(34px,6vw,60px);font-weight:400;line-height:1.1;margin:0 0 .3em}
+p{max-width:36em;margin:0 0 1em}
+ul{list-style:none;padding:0;margin:clamp(20px,4vw,48px) 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+li a{display:block;color:inherit;text-decoration:none}
+.pic{display:grid}.pic img{grid-area:1/1;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;display:block}.pic img+img{opacity:0;transition:opacity .9s}
+a:hover .pic img+img,a:focus-visible .pic img+img{opacity:1}
+a:focus-visible{outline:2px solid #2f6f80;outline-offset:4px}
+b{display:block;font-size:24px;font-weight:400}
+footer a{color:#2f6f80}
+@media (prefers-reduced-motion:reduce){.pic img+img{transition:none}}
+</style></head><body><main>
+<h1>Painted World</h1>
+<p>Four small places made of brushstrokes. Open one, press with your finger or mouse, and drag. Let go and it closes again. Sound starts with your first touch.</p>
+<ul>
+<li><a href="examples/tide/"><span class="pic"><img src="examples/tide/opening.jpg" alt="A cove with a chapel on a rock" width="1080" height="1080"><img src="examples/tide/reveal.jpg" alt="" loading="lazy"></span><b>The Tide Road</b>Pull the sea back.</a></li>
+<li><a href="examples/koi/"><span class="pic"><img src="examples/koi/opening.jpg" alt="A garden pond hidden under maple leaves" width="1080" height="1080"><img src="examples/koi/reveal.jpg" alt="" loading="lazy"></span><b>The Koi Pond</b>Sweep the leaves aside.</a></li>
+<li><a href="examples/mist/"><span class="pic"><img src="examples/mist/opening.jpg" alt="A hillside asleep under mist" width="1080" height="1080"><img src="examples/mist/reveal.jpg" alt="" loading="lazy"></span><b>The Mist Terraces</b>Roll the mist away.</a></li>
+<li><a href="examples/ivy/"><span class="pic"><img src="examples/ivy/opening.jpg" alt="An old brick wall hung with ivy" width="1080" height="1080"><img src="examples/ivy/reveal.jpg" alt="" loading="lazy"></span><b>The Ivy Door</b>Draw the ivy aside.</a></li>
+</ul>
+<footer><p>Drawn entirely in code. <a href="https://github.com/leojhonson/painted-world">Get the skill on GitHub</a> to make your own.</p></footer>
+</main></body></html>
